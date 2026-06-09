@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lorem-generator.chesten.workers.dev/sitemap.xml
